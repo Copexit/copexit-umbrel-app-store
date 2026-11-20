@@ -2,7 +2,7 @@ manifestVersion: 1
 id: copexit-am-i-exposed
 category: bitcoin
 name: "am-i.exposed"
-version: "0.43.2"
+version: "0.43.3"
 tagline: Bitcoin privacy scanner - see what the blockchain reveals about you
 description: >-
   Paste a Bitcoin address, transaction ID, xpub or descriptor, or an unsigned
@@ -22,13 +22,9 @@ description: >-
 
   Requires the Mempool app to be installed.
 releaseNotes: >-
-  CoinJoin detection is stricter about transactions one wallet could have
-  made on its own. A JoinMarket label now requires counts that fit real
-  participants, and a CoinJoin may be flagged as possibly single-wallet when
-  it signals RBF, when its inputs are linked, when equal outputs were later
-  spent together, or when no input came from an earlier CoinJoin and none
-  of its spent outputs went into a later one. Whirlpool and Wasabi results
-  are unchanged.
+  Freeze coins from the UTXO list: a snowflake button on each coin leaves it
+  out of coin selection, or brings it back. Frozen coins are kept with a
+  saved wallet and exported with the BIP329 labels.
 icon: https://raw.githubusercontent.com/Copexit/copexit-umbrel-app-store/master/copexit-am-i-exposed/icon.svg
 developer: Copexit
 website: https://am-i.exposed
