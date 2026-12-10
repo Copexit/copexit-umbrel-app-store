@@ -2,7 +2,7 @@ manifestVersion: 1
 id: copexit-am-i-exposed
 category: bitcoin
 name: "am-i.exposed"
-version: "0.45.0"
+version: "0.46.0"
 tagline: Bitcoin privacy scanner - see what the blockchain reveals about you
 description: >-
   Paste a Bitcoin address, transaction ID, xpub or descriptor, or an unsigned
@@ -22,11 +22,13 @@ description: >-
 
   Requires the Mempool app to be installed.
 releaseNotes: >-
-  Create the transaction the Coin Selection Advisor suggests: pick a plan,
-  review it, sign it on your hardware wallet (animated QR for Keystone,
-  Passport, Jade, SeedSigner and Coldcard Q, a PSBT file, or copy), and bring
-  the signed copy back. It must match what you reviewed before it can be
-  analyzed and broadcast through your own node.
+  Payjoin: pay a Payjoin payment link (BIP77, Experimental) from your
+  watch-only wallet, signing twice on your hardware wallet, and open a Payjoin
+  link to see both the clear view and what everyone else sees. A camera
+  scanner like Sparrow's (480p to 4K, camera select, zoom, torch, "n of m
+  parts" progress), QR scan in the recipient field, a master fingerprint step
+  in Create transaction, Broadcast as the main action in Before you send, and
+  exact fees in the Coin Selection Advisor.
 icon: https://raw.githubusercontent.com/Copexit/copexit-umbrel-app-store/master/copexit-am-i-exposed/icon.svg
 developer: Copexit
 website: https://am-i.exposed
