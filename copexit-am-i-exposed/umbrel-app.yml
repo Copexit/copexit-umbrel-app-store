@@ -2,7 +2,7 @@ manifestVersion: 1
 id: copexit-am-i-exposed
 category: bitcoin
 name: "am-i.exposed"
-version: "0.47.0"
+version: "0.48.0"
 tagline: Bitcoin privacy scanner - see what the blockchain reveals about you
 description: >-
   Paste a Bitcoin address, transaction ID, xpub or descriptor, or an unsigned
@@ -22,12 +22,12 @@ description: >-
 
   Requires the Mempool app to be installed.
 releaseNotes: >-
-  The watch-only wallet gets its own Wallets tab next to Scan, Graph and
-  Observatory, with a guided Connect a wallet sheet for hardware wallets,
-  QR codes and file exports. Wallets are kept encrypted under a password by
-  default. New Receive screen with a fresh address, QR code and an
-  experimental Payjoin receiving option (try it on testnet4 or signet
-  first). Guide, Install and About move under More.
+  The CoinJoin Observatory is now the Privacy Observatory, with an overview
+  page and a new Payjoin tab showing weekly Payjoin v2 relay counts from the
+  Payjoin Dev Kit dashboard (an upper bound from relay traffic, not on-chain
+  detection). New experimental Migrate to another wallet: moves each coin on
+  its own, at random heights over days or weeks, to a new wallet. Desktop
+  apps: right-click menus open again.
 icon: https://raw.githubusercontent.com/Copexit/copexit-umbrel-app-store/master/copexit-am-i-exposed/icon.svg
 developer: Copexit
 website: https://am-i.exposed
